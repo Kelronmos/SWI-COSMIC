@@ -1,0 +1,124 @@
+{
+  "project": "SWI-COSMIC",
+  "manifest_format": "swi-cosmic-component-manifest/v1",
+  "source_artifacts": [
+    "swi_cosmic_v01.py",
+    "swi_cosmic_v02.py",
+    "swi_cosmic_v03.py",
+    "swi_cosmic_v04.py",
+    "swi_cosmic_v051.py"
+  ],
+  "evidence_artifacts": [
+    "evidence/simulation_v01.json",
+    "evidence/simulation_v02.json",
+    "evidence/simulation_v03.json",
+    "evidence/simulation_v04.json",
+    "evidence/simulation_v051.json"
+  ],
+  "artifact_inventory": [
+    {
+      "path": "swi_cosmic_v01.py",
+      "size_bytes": 3363,
+      "sha256": "aaa1806108a338166881b4525925b3b94baaf331d9749d8c569bee236c423d29",
+      "integrity_status": "HASH_RECORDED_NOT_INDEPENDENTLY_VERIFIED"
+    },
+    {
+      "path": "swi_cosmic_v02.py",
+      "size_bytes": 4968,
+      "sha256": "6545c03ecf0f490cf177f17eaec583977a1547e36487cf16e93381bbe183b285",
+      "integrity_status": "HASH_RECORDED_NOT_INDEPENDENTLY_VERIFIED"
+    },
+    {
+      "path": "swi_cosmic_v03.py",
+      "size_bytes": 7191,
+      "sha256": "eadde0bc2ca930f4afe4c6454cc7be6692d9bb8b85df9eb5f158ae57d23701a5",
+      "integrity_status": "HASH_RECORDED_NOT_INDEPENDENTLY_VERIFIED"
+    },
+    {
+      "path": "swi_cosmic_v04.py",
+      "size_bytes": 8842,
+      "sha256": "5d26f6492f5b3341e8f0f7b142b8a9a7f1900d1e7adac3889b64119d37258d18",
+      "integrity_status": "HASH_RECORDED_NOT_INDEPENDENTLY_VERIFIED"
+    },
+    {
+      "path": "swi_cosmic_v051.py",
+      "size_bytes": 11433,
+      "sha256": "e20cc4a1058fb168da5adb9beef98ca5c24db58be8e1363925db85a30c48d838",
+      "integrity_status": "HASH_RECORDED_NOT_INDEPENDENTLY_VERIFIED"
+    },
+    {
+      "path": "evidence/simulation_v01.json",
+      "size_bytes": 1085,
+      "sha256": "0501e2afaf58d8a39667e70292334c08c2d3bd18789425b740eb4991a349bb14",
+      "integrity_status": "HASH_RECORDED_NOT_INDEPENDENTLY_VERIFIED"
+    },
+    {
+      "path": "evidence/simulation_v02.json",
+      "size_bytes": 1994,
+      "sha256": "909cebac9af34c2d1ab41d36fbd8ee8b496f93751893aaf0be82f5804c62b443",
+      "integrity_status": "HASH_RECORDED_NOT_INDEPENDENTLY_VERIFIED"
+    },
+    {
+      "path": "evidence/simulation_v03.json",
+      "size_bytes": 10181,
+      "sha256": "0f0396c942f27a37e4ae58dc0d6eec7f699fa353e4763ca214181a4ebd99f452",
+      "integrity_status": "HASH_RECORDED_NOT_INDEPENDENTLY_VERIFIED"
+    },
+    {
+      "path": "evidence/simulation_v04.json",
+      "size_bytes": 2234,
+      "sha256": "8812731eec16d41eed33fcc835f35f35b9f8571eb158d3755aaa82cbd4b2be22",
+      "integrity_status": "HASH_RECORDED_NOT_INDEPENDENTLY_VERIFIED"
+    },
+    {
+      "path": "evidence/simulation_v051.json",
+      "size_bytes": 2972,
+      "sha256": "8cd14f7207703dbf18255af640e9712d437a2e30f00633bb05dfe261d355bdbf",
+      "integrity_status": "HASH_RECORDED_NOT_INDEPENDENTLY_VERIFIED"
+    }
+  ],
+  "git_observation": {
+    "branch": "main",
+    "head_commit": null,
+    "working_tree_dirty": true,
+    "staged_entry_count": 11,
+    "untracked_entry_count": 7
+  },
+  "runtime_observation": {
+    "python_version": "3.13.13 (main, Apr 10 2026, 13:09:22) [Clang 21.0.0 (https://android.googlesource.com/toolchain/llvm-project 5e96669f0",
+    "python_implementation": "CPython",
+    "platform": "Android-13-aarch64-64bit-ELF",
+    "observation_only": true
+  },
+  "verification_boundary": {
+    "syntax_parse": "PASSED_DURING_MANIFEST_CREATION",
+    "evidence_json_parse": "PASSED_DURING_MANIFEST_CREATION",
+    "independent_verification": "NOT_PERFORMED",
+    "hardware_validation": "NOT_PERFORMED",
+    "physical_signal_validation": "NOT_PERFORMED",
+    "production_authorized": "NO"
+  },
+  "component": "micro-kernel",
+  "purpose": "Specify the proposed minimal trusted boundary for kernel startup and integrity checks.",
+  "implementation_status": "NOT_ESTABLISHED_BY_THIS_MANIFEST",
+  "scope": [
+    "Validate manifest structure and required fields.",
+    "Check declared artifact identity and integrity.",
+    "Reject missing, malformed, or mismatched required inputs.",
+    "Preserve failure records for inspection.",
+    "Keep integrity checking separate from permission and execution."
+  ],
+  "invariants": [
+    "MATCH_IS_NOT_PERMIT",
+    "PERMIT_IS_NOT_EXECUTE",
+    "INTEGRITY_CHECK_IS_NOT_AUTHORIZATION",
+    "FAILURE_MUST_NOT_SILENTLY_BYPASS_VALIDATION",
+    "NO_AUTOMATIC_AUTHORITY_ESCALATION"
+  ],
+  "authority": {
+    "may_validate_integrity": "SPECIFICATION_ONLY",
+    "may_grant_permission": false,
+    "may_execute_physical_actions": false,
+    "may_authorize_production": false
+  }
+}

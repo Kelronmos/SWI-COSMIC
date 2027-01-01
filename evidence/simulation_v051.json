@@ -1,0 +1,82 @@
+{
+  "schema": "swi-cosmic-v0.5.1",
+  "timestamp_utc": "2027-01-01T15:59:34.999755+00:00",
+  "mode": "TWO_WAY_LIGHT_TIME_AND_CLOCK_MODEL_SIMULATION",
+  "tests": [
+    {
+      "test": "STATIONARY_TWO_WAY_ANALYTICAL_CHECK",
+      "result": "PASS",
+      "details": {
+        "expected_round_trip_seconds": 6.671281903963041e-06,
+        "calculated_round_trip_seconds": 6.671281903963041e-06,
+        "absolute_error_seconds": 0.0
+      }
+    },
+    {
+      "test": "MOVING_OBJECT_LIGHT_TIME_EQUATIONS",
+      "result": "PASS",
+      "details": {
+        "transmit_time_s": 0.0,
+        "target_receive_time_s": 3.335774475337518e-06,
+        "beacon_receive_time_s": 6.671593458792863e-06,
+        "round_trip_seconds": 6.671593458792863e-06,
+        "outbound_residual_seconds": 0.0,
+        "return_residual_seconds": 7.584369432109998e-22
+      }
+    },
+    {
+      "test": "MOVEMENT_CHANGES_ROUND_TRIP_TIME",
+      "result": "PASS",
+      "details": {
+        "full_model_round_trip_seconds": 6.671593458792863e-06,
+        "initial_distance_approximation_seconds": 6.671281903963041e-06,
+        "difference_seconds": 3.1155482982209127e-10
+      }
+    },
+    {
+      "test": "CALIBRATED_CLOCK_OFFSET_AND_DRIFT",
+      "result": "PASS",
+      "details": {
+        "clock_offset_s": 0.125,
+        "fractional_drift": 2.5e-06,
+        "maximum_recovery_error_s": 1.207021949837378e-17
+      }
+    },
+    {
+      "test": "CLOCK_OFFSET_CANCELLATION_AND_DRIFT_EFFECT",
+      "result": "PASS",
+      "details": {
+        "true_elapsed_s": 0.25,
+        "device_elapsed_s": 0.2500024999999937,
+        "expected_device_elapsed_s": 0.2500025,
+        "offset_cancels": true,
+        "drift_requires_calibration": true
+      }
+    },
+    {
+      "test": "SUPERLUMINAL_INPUT_REJECTED",
+      "result": "PASS",
+      "details": {}
+    }
+  ],
+  "overall_result": "PASS",
+  "previous_evidence": {
+    "file": "simulation_v04.json",
+    "sha256_of_original_file_bytes": "8812731eec16d41eed33fcc835f35f35b9f8571eb158d3755aaa82cbd4b2be22"
+  },
+  "hardware_execution": "NOT_PERFORMED",
+  "physical_signal_execution": "NOT_PERFORMED",
+  "production_authorized": false,
+  "limitations": [
+    "All positions, velocities and timestamps are simulated.",
+    "The target retransponder is assumed to respond instantaneously.",
+    "The clock model is affine and does not model clock noise or temperature effects.",
+    "Clock offset and drift are treated as known calibration inputs in the recovery test.",
+    "No independent clock synchronization was performed.",
+    "No atmospheric, plasma, gravitational or relativistic propagation corrections are included.",
+    "No navigation position estimator is implemented in this version.",
+    "No cryptographic beacon authentication or secure distance bounding is implemented.",
+    "A passing equation test does not establish real-world ranging accuracy."
+  ],
+  "sha256": "fbff48eb4c1d530560d4e198364cc6d933f070120a5ec505dbf8a5339a2d04e6"
+}

@@ -1,0 +1,81 @@
+{
+  "schema": "swi-cosmic-v0.4",
+  "timestamp_utc": "2027-01-01T15:57:20.113969+00:00",
+  "mode": "FAULT_INJECTION_SIMULATION",
+  "residual_threshold_m": 0.25,
+  "scenarios": [
+    {
+      "scenario": "SINGLE_FALSE_BEACON",
+      "available_references": 6,
+      "status": "POSITION_RECONSTRUCTED",
+      "position_m": [
+        12.0,
+        8.0,
+        4.999999999999997
+      ],
+      "position_error_m": 2.6645352591003757e-15,
+      "inconsistent_references": [
+        "S6"
+      ],
+      "result": "PASS"
+    },
+    {
+      "scenario": "ONE_MISSING_BEACON",
+      "available_references": 5,
+      "status": "POSITION_RECONSTRUCTED",
+      "position_m": [
+        12.0,
+        8.0,
+        4.999999999999997
+      ],
+      "position_error_m": 2.6645352591003757e-15,
+      "inconsistent_references": [],
+      "result": "PASS"
+    },
+    {
+      "scenario": "INDIVIDUAL_CLOCK_FAULT",
+      "available_references": 6,
+      "status": "POSITION_RECONSTRUCTED",
+      "position_m": [
+        12.0,
+        8.0,
+        4.999999999999999
+      ],
+      "position_error_m": 8.881784197001252e-16,
+      "inconsistent_references": [
+        "S5"
+      ],
+      "result": "PASS"
+    },
+    {
+      "scenario": "POSITION_DISCONTINUITY",
+      "displacements_m": [
+        0.8789197915623478,
+        0.8789197915623462,
+        10.80613251815838,
+        9.207198270918248
+      ],
+      "maximum_allowed_m_per_epoch": 2.0,
+      "status": "ANOMALY_DETECTED",
+      "result": "PASS"
+    }
+  ],
+  "common_clock_test": {
+    "scenario": "COMMON_CLOCK_OFFSET",
+    "status": "NOT_OBSERVABLE_WITHOUT_INDEPENDENT_CLOCK_REFERENCE",
+    "result": "NOT_TESTED"
+  },
+  "overall_result": "PASS",
+  "hardware_execution": "NOT_PERFORMED",
+  "production_authorized": false,
+  "limitations": [
+    "Simulated signals only.",
+    "No real clock synchronisation.",
+    "No relativistic light-time correction.",
+    "No cryptographic beacon authentication.",
+    "Jump test uses synthetic positions.",
+    "A residual identifies inconsistency, not malicious intent."
+  ],
+  "previous_evidence_sha256": "c2d5de4621388f72ed083f4fcf2702e3f4f565efca64a83bc6308de36955a716",
+  "sha256": "7b4b215d52f6ac1489b76fe68cc0414936cf755791dc9431322e8f4e77f72d16"
+}

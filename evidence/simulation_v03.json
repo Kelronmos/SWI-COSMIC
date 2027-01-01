@@ -1,0 +1,383 @@
+{
+  "schema": "swi-cosmic-v0.3",
+  "timestamp_utc": "2027-01-01T15:56:26.312451+00:00",
+  "mode": "MOVING_3D_SIMULATION",
+  "space_s_references_m": {
+    "S1": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "S2": [
+      20.0,
+      0.0,
+      0.0
+    ],
+    "S3": [
+      0.0,
+      20.0,
+      0.0
+    ],
+    "S4": [
+      0.0,
+      0.0,
+      20.0
+    ],
+    "S5": [
+      20.0,
+      20.0,
+      0.0
+    ],
+    "S6": [
+      20.0,
+      0.0,
+      20.0
+    ]
+  },
+  "true_velocity_mps": [
+    0.8,
+    0.35,
+    0.1
+  ],
+  "epochs": [
+    {
+      "epoch_seconds": 0.0,
+      "ground_truth_position_m": [
+        12.0,
+        8.0,
+        5.0
+      ],
+      "estimated_position_m": [
+        11.999201008660629,
+        8.006885487174713,
+        4.9997844592196685
+      ],
+      "position_error_m": 0.006935039914919012,
+      "range_residual_rms_m": 0.001845638211206756,
+      "iterations": 5,
+      "measurements": [
+        {
+          "reference": "S1",
+          "round_trip_seconds": 1.0183269868966315e-07,
+          "timing_noise_seconds": 0.0,
+          "range_m": 15.264337522473747
+        },
+        {
+          "reference": "S2",
+          "round_trip_seconds": 8.255919984493393e-08,
+          "timing_noise_seconds": 4.0000000000000004e-11,
+          "range_m": 12.37531272601298
+        },
+        {
+          "reference": "S3",
+          "round_trip_seconds": 1.1799702530264542e-07,
+          "timing_noise_seconds": -3e-11,
+          "range_m": 17.68730912608413
+        },
+        {
+          "reference": "S4",
+          "round_trip_seconds": 1.3884038384491187e-07,
+          "timing_noise_seconds": 2.0000000000000002e-11,
+          "range_m": 20.81164997126481
+        },
+        {
+          "reference": "S5",
+          "round_trip_seconds": 1.0178269868966314e-07,
+          "timing_noise_seconds": -5.000000000000001e-11,
+          "range_m": 15.256842711023745
+        },
+        {
+          "reference": "S6",
+          "round_trip_seconds": 1.2535200728996283e-07,
+          "timing_noise_seconds": 1.0000000000000001e-11,
+          "range_m": 18.789793190345936
+        }
+      ]
+    },
+    {
+      "epoch_seconds": 1.0,
+      "ground_truth_position_m": [
+        12.8,
+        8.35,
+        5.1
+      ],
+      "estimated_position_m": [
+        12.802680029476038,
+        8.345500992143625,
+        5.101817934971297
+      ],
+      "position_error_m": 0.005543330879896456,
+      "range_residual_rms_m": 0.0019100799848888377,
+      "iterations": 5,
+      "measurements": [
+        {
+          "reference": "S1",
+          "round_trip_seconds": 1.0750271613147444e-07,
+          "timing_noise_seconds": 2.0000000000000002e-11,
+          "range_m": 16.114251755365487
+        },
+        {
+          "reference": "S2",
+          "round_trip_seconds": 8.101234705312343e-08,
+          "timing_noise_seconds": -3e-11,
+          "range_m": 12.143445325702466
+        },
+        {
+          "reference": "S3",
+          "round_trip_seconds": 1.2041412685033554e-07,
+          "timing_noise_seconds": 4.0000000000000004e-11,
+          "range_m": 18.049623533192946
+        },
+        {
+          "reference": "S4",
+          "round_trip_seconds": 1.423728042650312e-07,
+          "timing_noise_seconds": -2.0000000000000002e-11,
+          "range_m": 21.34114647148329
+        },
+        {
+          "reference": "S5",
+          "round_trip_seconds": 9.752491352814493e-08,
+          "timing_noise_seconds": 3e-11,
+          "range_m": 14.61861677142001
+        },
+        {
+          "reference": "S6",
+          "round_trip_seconds": 1.2364693856528743e-07,
+          "timing_noise_seconds": -1.0000000000000001e-11,
+          "range_m": 18.534209818331256
+        }
+      ]
+    },
+    {
+      "epoch_seconds": 2.0,
+      "ground_truth_position_m": [
+        13.6,
+        8.7,
+        5.2
+      ],
+      "estimated_position_m": [
+        13.597551586908107,
+        8.703846352067272,
+        5.1960215172226585
+      ],
+      "position_error_m": 0.006051237567933201,
+      "range_residual_rms_m": 0.0026923093971830017,
+      "iterations": 5,
+      "measurements": [
+        {
+          "reference": "S1",
+          "round_trip_seconds": 1.1313445985484894e-07,
+          "timing_noise_seconds": -2.0000000000000002e-11,
+          "range_m": 16.958428902193745
+        },
+        {
+          "reference": "S2",
+          "round_trip_seconds": 7.999916569637185e-08,
+          "timing_noise_seconds": 3e-11,
+          "range_m": 11.991573261032299
+        },
+        {
+          "reference": "S3",
+          "round_trip_seconds": 1.229162682486507e-07,
+          "timing_noise_seconds": -4.0000000000000004e-11,
+          "range_m": 18.424685093225175
+        },
+        {
+          "reference": "S4",
+          "round_trip_seconds": 1.4616325817849114e-07,
+          "timing_noise_seconds": 5.000000000000001e-11,
+          "range_m": 21.90932121930923
+        },
+        {
+          "reference": "S5",
+          "round_trip_seconds": 9.331405680619175e-08,
+          "timing_noise_seconds": -1.0000000000000001e-11,
+          "range_m": 13.987425227939926
+        },
+        {
+          "reference": "S6",
+          "round_trip_seconds": 1.2225019223033876e-07,
+          "timing_noise_seconds": 2.0000000000000002e-11,
+          "range_m": 18.32484280985288
+        }
+      ]
+    },
+    {
+      "epoch_seconds": 3.0,
+      "ground_truth_position_m": [
+        14.4,
+        9.05,
+        5.3
+      ],
+      "estimated_position_m": [
+        14.40108431909005,
+        9.044370965552902,
+        5.301691953840174
+      ],
+      "position_error_m": 0.005976996276805352,
+      "range_residual_rms_m": 0.0019219070263110996,
+      "iterations": 5,
+      "measurements": [
+        {
+          "reference": "S1",
+          "round_trip_seconds": 1.1885481930883752e-07,
+          "timing_noise_seconds": 1.0000000000000001e-11,
+          "range_m": 17.81588921287113
+        },
+        {
+          "reference": "S2",
+          "round_trip_seconds": 7.927604302997448e-08,
+          "timing_noise_seconds": -4.0000000000000004e-11,
+          "range_m": 11.883179900234909
+        },
+        {
+          "reference": "S3",
+          "round_trip_seconds": 1.2577897249004436e-07,
+          "timing_noise_seconds": 2.0000000000000002e-11,
+          "range_m": 18.853793663752388
+        },
+        {
+          "reference": "S4",
+          "round_trip_seconds": 1.4994072880423515e-07,
+          "timing_noise_seconds": -3e-11,
+          "range_m": 22.47554982126653
+        },
+        {
+          "reference": "S5",
+          "round_trip_seconds": 8.938350993292274e-08,
+          "timing_noise_seconds": 4.0000000000000004e-11,
+          "range_m": 13.398251073729162
+        },
+        {
+          "reference": "S6",
+          "round_trip_seconds": 1.2105090114249572e-07,
+          "timing_noise_seconds": -2.0000000000000002e-11,
+          "range_m": 18.1450735983119
+        }
+      ]
+    },
+    {
+      "epoch_seconds": 4.0,
+      "ground_truth_position_m": [
+        15.2,
+        9.4,
+        5.4
+      ],
+      "estimated_position_m": [
+        15.19461143940325,
+        9.398710341861326,
+        5.399225051888306
+      ],
+      "position_error_m": 0.005594671392969208,
+      "range_residual_rms_m": 0.0036296012150429896,
+      "iterations": 6,
+      "measurements": [
+        {
+          "reference": "S1",
+          "round_trip_seconds": 1.2452124303483274e-07,
+          "timing_noise_seconds": -3e-11,
+          "range_m": 18.665264761313942
+        },
+        {
+          "reference": "S2",
+          "round_trip_seconds": 7.911338578639724e-08,
+          "timing_noise_seconds": 2.0000000000000002e-11,
+          "range_m": 11.858798192803146
+        },
+        {
+          "reference": "S3",
+          "round_trip_seconds": 1.287778383577726e-07,
+          "timing_noise_seconds": 1.0000000000000001e-11,
+          "range_m": 19.303312348601665
+        },
+        {
+          "reference": "S4",
+          "round_trip_seconds": 1.5391491727800254e-07,
+          "timing_noise_seconds": -4.0000000000000004e-11,
+          "range_m": 23.071265686819526
+        },
+        {
+          "reference": "S5",
+          "round_trip_seconds": 8.5609832489713e-08,
+          "timing_noise_seconds": 3e-11,
+          "range_m": 12.83259105552966
+        },
+        {
+          "reference": "S6",
+          "round_trip_seconds": 1.2023680496506468e-07,
+          "timing_noise_seconds": 5.000000000000001e-11,
+          "range_m": 18.023043651271674
+        }
+      ]
+    }
+  ],
+  "velocity_results": [
+    {
+      "epoch_seconds": 0.0,
+      "estimated_velocity_mps": [
+        0.8034790208154092,
+        0.3386155049689119,
+        0.1020334757516288
+      ],
+      "true_velocity_mps": [
+        0.8,
+        0.35,
+        0.1
+      ],
+      "velocity_error_mps": 0.012076644259867129
+    },
+    {
+      "epoch_seconds": 1.0,
+      "estimated_velocity_mps": [
+        0.794871557432069,
+        0.35834535992364636,
+        0.09420358225136116
+      ],
+      "true_velocity_mps": [
+        0.8,
+        0.35,
+        0.1
+      ],
+      "velocity_error_mps": 0.01138175795492529
+    },
+    {
+      "epoch_seconds": 2.0,
+      "estimated_velocity_mps": [
+        0.8035327321819423,
+        0.34052461348563057,
+        0.1056704366175154
+      ],
+      "true_velocity_mps": [
+        0.8,
+        0.35,
+        0.1
+      ],
+      "velocity_error_mps": 0.011593834469203182
+    },
+    {
+      "epoch_seconds": 3.0,
+      "estimated_velocity_mps": [
+        0.7935271203132004,
+        0.35433937630842394,
+        0.0975330980481317
+      ],
+      "true_velocity_mps": [
+        0.8,
+        0.35,
+        0.1
+      ],
+      "velocity_error_mps": 0.008173980879964574
+    }
+  ],
+  "max_position_error_m": 0.006935039914919012,
+  "max_velocity_error_mps": 0.012076644259867129,
+  "acceptance": {
+    "position_error_limit_m": 0.1,
+    "velocity_error_limit_mps": 0.05
+  },
+  "result": "PASS",
+  "model_limitation": "Snapshot ranging approximation; moving-target light-time not modelled.",
+  "hardware_execution": "NOT_PERFORMED",
+  "production_authorized": false,
+  "sha256": "c2d5de4621388f72ed083f4fcf2702e3f4f565efca64a83bc6308de36955a716"
+}
